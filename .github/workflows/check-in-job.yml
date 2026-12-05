@@ -4,7 +4,7 @@ on:
   schedule:
     # 北京时间 20:15 (UTC 12:15) 和 北京时间 00:15 (UTC 16:15)
     - cron: '15 12,16 * * *'
-  workflow_dispatch:  # 允许手动触发
+  workflow_dispatch:  # 允许手动触发很棒棒
 
 jobs:
   checkin:
